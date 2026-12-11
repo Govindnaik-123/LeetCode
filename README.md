@@ -439,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3884-first-matching-character-from-both-ends](https://github.com/Govindnaik-123/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3921-score-validator](https://github.com/Govindnaik-123/LeetCode/tree/master/3921-score-validator) |
 | [3931-check-adjacent-digit-differences](https://github.com/Govindnaik-123/LeetCode/tree/master/3931-check-adjacent-digit-differences) |
+| [3983-subsequence-after-one-replacement](https://github.com/Govindnaik-123/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 | [4006-count-valid-prefixes](https://github.com/Govindnaik-123/LeetCode/tree/master/4006-count-valid-prefixes) |
 ## Number Theory
 |  |
@@ -481,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Govindnaik-123/LeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Govindnaik-123/LeetCode/tree/master/2367-number-of-arithmetic-triplets) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Govindnaik-123/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Govindnaik-123/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Indexed Tree
 |  |
 | ------- |
