@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Govindnaik-123/LeetCode/tree/master/0015-3sum) |
+| [0031-next-permutation](https://github.com/Govindnaik-123/LeetCode/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Govindnaik-123/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0054-spiral-matrix](https://github.com/Govindnaik-123/LeetCode/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/Govindnaik-123/LeetCode/tree/master/0075-sort-colors) |
@@ -512,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Govindnaik-123/LeetCode/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Govindnaik-123/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0031-next-permutation](https://github.com/Govindnaik-123/LeetCode/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Govindnaik-123/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Govindnaik-123/LeetCode/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Govindnaik-123/LeetCode/tree/master/0075-sort-colors) |
